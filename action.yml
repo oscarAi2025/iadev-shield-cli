@@ -1,0 +1,48 @@
+name: IA DEV Shield
+description: Nine offline Node.js release checks for your repository root
+author: IA DEV
+branding:
+  icon: shield
+  color: blue
+inputs:
+  mode:
+    description: report, fail or strict
+    required: false
+    default: report
+  language:
+    description: en or es
+    required: false
+    default: en
+outputs:
+  passed:
+    description: Passed checks
+    value: ${{ steps.review.outputs.passed }}
+  review:
+    description: Checks needing human review
+    value: ${{ steps.review.outputs.review }}
+  failed:
+    description: Failed checks
+    value: ${{ steps.review.outputs.failed }}
+runs:
+  using: composite
+  steps:
+    - id: review
+      shell: bash
+      env:
+        SHIELD_PATH: ${{ github.action_path }}
+        SHIELD_MODE: ${{ inputs.mode }}
+        SHIELD_LANGUAGE: ${{ inputs.language }}
+      run: |
+        flags=(--ci)
+        case "$SHIELD_MODE" in
+          report) flags+=(--report-only) ;;
+          fail) ;;
+          strict) flags+=(--strict) ;;
+          *) echo 'Expected report, fail or strict'; exit 2 ;;
+        esac
+        case "$SHIELD_LANGUAGE" in
+          es) flags+=(--es) ;;
+          en) ;;
+          *) echo 'Expected en or es'; exit 2 ;;
+        esac
+        node "$SHIELD_PATH/shield.mjs" "${flags[@]}"
