@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// IA DEV Shield 1.1.0 | Free to run locally and in CI. See README.md.
+// IA DEV Shield 1.1.1 | Free to run locally and in CI. See README.md.
 import { realpathSync, closeSync, constants, fstatSync, openSync, readSync, readdirSync, lstatSync, mkdtempSync, writeFileSync, rmSync, appendFileSync } from 'node:fs';
 import { join, resolve, parse, sep } from 'node:path';
 import { tmpdir } from 'node:os';
 import assert from 'node:assert/strict';
 
-const version = '1.1.0';
+const version = '1.1.1';
 const states = ['pass','review','fail'];
 const checks = [
  ['environment','Local environment files','Archivos de entorno','Exclude local .env files from the release.','Excluye los archivos .env locales de la entrega.'],
@@ -152,7 +152,17 @@ function selfTest(){
 }
 function main(args){
  if(args.includes('--help')||args.includes('-h')){
-  console.log('node shield.mjs [folder] [--es] [--json] [--strict | --report-only]\nnode shield.mjs --self-test\nhttps://shield.iadevinvestiments.com/');return;
+  const es=args.includes('--es');
+  console.log([
+   'IA DEV Shield '+version,
+   es?'Indica la carpeta de tu app Node.js con package.json.':'Choose your Node.js project folder containing package.json.',
+   'node shield.mjs "../my-app"'+(es?' --es':''),
+   'node shield.mjs [folder] [--es] [--json] [--strict | --report-only]',
+   'node shield.mjs --self-test',
+   es?'Demo gratuita en el navegador':'Free browser demo',
+   'https://shield.iadevinvestiments.com/#results',
+   'GitHub Action · https://github.com/marketplace/actions/ia-dev-shield'
+  ].join('\n'));return;
  }
  if(args.includes('--version'))return console.log(version);
  if(args.includes('--self-test'))return selfTest();
