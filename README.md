@@ -1,15 +1,45 @@
-# IA DEV Shield · CLI + GitHub Action
+<p align="center">
+  <a href="https://iadev-shield.netlify.app/#results"><img src="./assets/shield.svg" width="100%" alt="IA DEV Shield · Ciberseguridad gratis para apps creadas con IA. Nueve controles para Node.js antes de publicar."></a>
+</p>
 
-**Catch release mistakes before your Node.js project reaches a client.**  
-**Revisa tu entrega de Node.js antes de enviarla al cliente.**
+<p align="center">
+  <a href="https://iadev-shield.netlify.app/#results"><img alt="Probar la demo gratis" src="https://img.shields.io/badge/PROBAR_LA_DEMO-Gratis-1362ED?style=for-the-badge"></a>
+  <a href="https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip"><img alt="Descargar el CLI gratis" src="https://img.shields.io/badge/DESCARGAR_CLI-ZIP-087660?style=for-the-badge"></a>
+  <a href="#2--github-action"><img alt="Activar GitHub Action" src="https://img.shields.io/badge/ACTIVAR-GitHub_Action-10294D?style=for-the-badge&logo=github"></a>
+</p>
 
-[![Verify Shield](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml/badge.svg)](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml)
+# Ciberseguridad para apps creadas con IA y APIs Node.js
 
-[**Download ZIP · Descargar gratis**](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip)  ·  [**Open Shield / Abrir Shield**](https://iadev-shield.netlify.app/)  ·  [**Hablar con Óscar**](https://iadev-shield.netlify.app/#oscar)
+Tu app ya funciona. Vas a enviar el ZIP al cliente. **¿Has comprobado si también le estás enviando tu archivo `.env`?**
 
-A forgotten `.env` file, a copied `node_modules` folder or a lockfile that disagrees with your package manager can derail a handoff. Shield gives you a checklist and a next step for every finding. Free for personal and commercial use. No account, external package, telemetry or API key required.
+IA DEV Shield revisa la entrega y te indica qué corregir. Úsalo con proyectos creados con Cursor, Copilot, Claude Code o cualquier otra herramienta que genere un proyecto Node.js. **Gratis para uso personal y comercial.** El CLI funciona sin cuenta, claves de API ni dependencias externas.
 
-¿Vas a entregar una app creada con IA? Comprueba si incluyes por error un archivo de entorno, una carpeta de dependencias o un bloqueo incompatible. Obtén nueve resultados y una acción concreta para cada punto pendiente. El CLI se ejecuta en tu equipo y no envía el proyecto a IA DEV.
+[![Verify Shield](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml/badge.svg)](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml) · [English quick start](#1--quick-start--empieza-en-un-minuto) · [Los 9 controles](#3--nine-checks--nueve-controles)
+
+**Free application security checklist for AI-built Node.js apps and APIs.** Check your release folder locally or run the GitHub Action on pull requests. Get nine results with next steps. [Download the CLI](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip) · [See a real workflow run](https://github.com/oscarAi2025/iadev-shield-cli/actions/runs/52568179078)
+
+## ¿Qué quieres revisar hoy?
+
+| Tengo… | Qué obtengo | Empieza gratis |
+| --- | --- | --- |
+| Un **ZIP** para entregar | Informe en el navegador, exportable a PDF y JSON | [**Revisar mi ZIP →**](https://iadev-shield.netlify.app/) |
+| Una **app en mi equipo** | Nueve controles en la terminal, sin subir el proyecto | [**Descargar el CLI →**](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip) |
+| Un **repositorio en GitHub** | Resumen en cada push y pull request | [**Copiar el workflow →**](#2--github-action) |
+| Varios **proyectos públicos** | Historial de resúmenes de GitHub Actions con cuenta gratuita | [**Abrir mi panel →**](https://iadev-shield.netlify.app/dashboard) |
+
+## Prueba la diferencia antes de instalar nada
+
+En la [**demo de la app de reservas**](https://iadev-shield.netlify.app/#results), pulsa **ZIP inicial** y después **ZIP corregido**. Los dos archivos pasan por los mismos controles del navegador.
+
+| Entrega de ejemplo | Fallidos | Pendientes | Superados |
+| --- | ---: | ---: | ---: |
+| ZIP inicial | 2 | 4 | 3 |
+| ZIP corregido | 0 | 0 | **9** |
+
+Si aparece `.env`, retíralo del paquete y revisa en privado si compartiste alguna clave. Si falta el comando de pruebas, configúralo y ejecuta las pruebas reales antes de entregar.
+
+> [!IMPORTANT]
+> Shield comprueba el empaquetado. El CLI analiza el manifiesto y los nombres en la raíz del proyecto. No inspecciona el contenido de las claves, prueba endpoints ni evalúa el modelo de IA. Nueve resultados favorables no certifican la seguridad de la aplicación.
 
 ## 1 · Quick start / Empieza en un minuto
 
