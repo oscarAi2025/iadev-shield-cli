@@ -1,5 +1,5 @@
 name: IA DEV Shield
-description: Twelve offline Node.js release checks for your repository root
+description: Node.js security checklist for AI-built apps and APIs. Check .env files, npm credentials and dependency sources offline.
 author: IA DEV
 branding:
   icon: shield
