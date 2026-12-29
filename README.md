@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://iadev-shield.netlify.app/#results"><img src="./assets/shield.svg" width="100%" alt="IA DEV Shield · Ciberseguridad gratis para apps creadas con IA. Nueve controles para Node.js antes de publicar."></a>
+  <a href="https://shield.iadevinvestiments.com/#results"><img src="./assets/shield.svg" width="100%" alt="IA DEV Shield · Ciberseguridad gratis para apps creadas con IA. Revisión de entregas Node.js antes de publicar."></a>
 </p>
 
 <p align="center">
-  <a href="https://iadev-shield.netlify.app/#results"><img alt="Probar la demo gratis" src="https://img.shields.io/badge/PROBAR_LA_DEMO-Gratis-1362ED?style=for-the-badge"></a>
+  <a href="https://shield.iadevinvestiments.com/#results"><img alt="Probar la demo gratis" src="https://img.shields.io/badge/PROBAR_LA_DEMO-Gratis-1362ED?style=for-the-badge"></a>
   <a href="https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip"><img alt="Descargar el CLI gratis" src="https://img.shields.io/badge/DESCARGAR_CLI-ZIP-087660?style=for-the-badge"></a>
   <a href="#2--github-action"><img alt="Activar GitHub Action" src="https://img.shields.io/badge/ACTIVAR-GitHub_Action-10294D?style=for-the-badge&logo=github"></a>
 </p>
@@ -14,22 +14,24 @@ Tu app ya funciona. Vas a enviar el ZIP al cliente. **¿Has comprobado si tambi�
 
 IA DEV Shield revisa la entrega y te indica qué corregir. Úsalo con proyectos creados con Cursor, Copilot, Claude Code o cualquier otra herramienta que genere un proyecto Node.js. **Gratis para uso personal y comercial.** El CLI funciona sin cuenta, claves de API ni dependencias externas.
 
-[![Verify Shield](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml/badge.svg)](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml) · [English quick start](#1--quick-start--empieza-en-un-minuto) · [Los 9 controles](#3--nine-checks--nueve-controles)
+[![Verify Shield](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml/badge.svg)](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml) · [English quick start](#1--quick-start--empieza-en-un-minuto) · [Los 12 controles del CLI](#3--twelve-checks--doce-controles)
 
-**Free application security checklist for AI-built Node.js apps and APIs.** Check your release folder locally or run the GitHub Action on pull requests. Get nine results with next steps. [Download the CLI](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip) · [See a real workflow run](https://github.com/oscarAi2025/iadev-shield-cli/actions/runs/52568179078)
+**Free application security checklist for AI-built Node.js apps and APIs.** Check your release folder locally or run the GitHub Action on pull requests. Get twelve results with next steps. [Download the CLI](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip) · [See a real workflow run](https://github.com/oscarAi2025/iadev-shield-cli/actions/runs/52593274720)
+
+**¿Has encontrado algo que corregir?** [Aprende a proteger tus apps con el máster de IA DEV Academy](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield) · [Revisa tu proyecto con Óscar](https://shield.iadevinvestiments.com/#oscar)
 
 ## ¿Qué quieres revisar hoy?
 
 | Tengo… | Qué obtengo | Empieza gratis |
 | --- | --- | --- |
-| Un **ZIP** para entregar | Informe en el navegador, exportable a PDF y JSON | [**Revisar mi ZIP →**](https://iadev-shield.netlify.app/) |
-| Una **app en mi equipo** | Nueve controles en la terminal, sin subir el proyecto | [**Descargar el CLI →**](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip) |
+| Un **ZIP** para entregar | Informe en el navegador, exportable a PDF y JSON | [**Revisar mi ZIP →**](https://shield.iadevinvestiments.com/) |
+| Una **app en mi equipo** | Doce controles en la terminal, sin subir el proyecto | [**Descargar el CLI →**](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip) |
 | Un **repositorio en GitHub** | Resumen en cada push y pull request | [**Copiar el workflow →**](#2--github-action) |
-| Varios **proyectos públicos** | Historial de resúmenes de GitHub Actions con cuenta gratuita | [**Abrir mi panel →**](https://iadev-shield.netlify.app/dashboard) |
+| Varios **proyectos públicos** | Historial de resúmenes de GitHub Actions con cuenta gratuita | [**Abrir mi panel →**](https://shield.iadevinvestiments.com/dashboard) |
 
 ## Prueba la diferencia antes de instalar nada
 
-En la [**demo de la app de reservas**](https://iadev-shield.netlify.app/#results), pulsa **ZIP inicial** y después **ZIP corregido**. Los dos archivos pasan por los mismos controles del navegador.
+En la [**demo de la app de reservas**](https://shield.iadevinvestiments.com/#results), pulsa **ZIP inicial** y después **ZIP corregido**. Los dos archivos pasan por los mismos controles del navegador.
 
 | Entrega de ejemplo | Fallidos | Pendientes | Superados |
 | --- | ---: | ---: | ---: |
@@ -39,7 +41,7 @@ En la [**demo de la app de reservas**](https://iadev-shield.netlify.app/#results
 Si aparece `.env`, retíralo del paquete y revisa en privado si compartiste alguna clave. Si falta el comando de pruebas, configúralo y ejecuta las pruebas reales antes de entregar.
 
 > [!IMPORTANT]
-> Shield comprueba el empaquetado. El CLI analiza el manifiesto y los nombres en la raíz del proyecto. No inspecciona el contenido de las claves, prueba endpoints ni evalúa el modelo de IA. Nueve resultados favorables no certifican la seguridad de la aplicación.
+> El navegador aplica 9 controles al ZIP. El CLI y la Action añaden 3 comprobaciones locales sobre dependencias, credenciales del registro y exclusiones de Git. No hacen peticiones a tu API ni buscan CVE. Un informe favorable no certifica la seguridad de la aplicación.
 
 ## 1 · Quick start / Empieza en un minuto
 
@@ -65,7 +67,7 @@ node shield.mjs ../my-app
 node shield.mjs ../my-app --json > report.json
 ```
 
-The CLI report is a standalone checklist. For the [web dashboard](https://iadev-shield.netlify.app/dashboard), import a GitHub Actions run list or connect a public repository. For a printable review, [open your original ZIP in Shield](https://iadev-shield.netlify.app/).
+The CLI report is a standalone checklist. For the [web dashboard](https://shield.iadevinvestiments.com/dashboard), import a GitHub Actions run list or connect a public repository. For a printable review, [open your original ZIP in Shield](https://shield.iadevinvestiments.com/).
 
 El JSON del CLI es un informe independiente. Para generar un PDF abre el ZIP original en Shield. El panel también permite consultar ejecuciones de GitHub Actions.
 
@@ -87,7 +89,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: oscarAi2025/iadev-shield-cli@7931a094040774617faa7d9234a7f66a0478a4a7
+      - uses: oscarAi2025/iadev-shield-cli@69b797effb2f18000ad7e5a18cd92f05b5ee071f
         id: shield
         with:
           language: es
@@ -104,7 +106,7 @@ For English set `language: en`. Outputs are `passed`, `review` and `failed`. Pin
 
 Exit codes / Códigos de salida — 0 accepted · 1 blocked by selected policy · 2 invalid input, unreadable file or invalid manifest. A valid root `package.json` of up to 1 MiB is required. Input errors stop the job even in report mode.
 
-## 3 · Nine checks / Nueve controles
+## 3 · Twelve checks / Doce controles
 
 | Check | Qué se comprueba |
 | --- | --- |
@@ -117,15 +119,22 @@ Exit codes / Códigos de salida — 0 accepted · 1 blocked by selected policy �
 | Package manager | Nombre y versión concreta de npm, pnpm, Yarn o Bun |
 | Consistency | Correspondencia entre gestor y bloqueo |
 | Runtime | Declaración de versión de Node.js |
+| Dependency sources | Referencias de dependencias que requieren revisión manual |
+| Registry credentials | Indicios de credenciales incrustadas en la configuración del registro |
+| Secret hygiene | Exclusiones de archivos de entorno y nombres de claves privadas en la raíz |
 
-**Scope.** The CLI reads the root manifest and checks file names. It does not execute the project, inspect secret values, scan nested packages, run tests or certify an application. A pass only confirms the listed checks. GitHub hosts the CI job and stores its logs according to the repository settings.
+**Scope.** The CLI reads the root manifest, file names and local .npmrc and .gitignore settings. It does not execute the project, print credentials, scan nested packages, run tests or certify an application. A pass only confirms the listed checks. GitHub hosts the CI job and stores its logs according to the repository settings.
 
-**Alcance.** Un resultado favorable solo cubre la lista anterior. No se ejecutan scripts ni se leen valores de archivos .env. Comprueba los resultados, las pruebas reales y la configuración antes de entregar.
+**Alcance.** Un resultado favorable solo cubre la lista anterior. El CLI revisa también .npmrc y .gitignore en la raíz. No se ejecutan scripts ni se leen valores de archivos .env. Comprueba los resultados, las pruebas reales y la configuración antes de entregar.
 
-## 4 · From checklist to handoff / De la revisión a la entrega
+## 4 · De la revisión a la entrega
 
-- [Free web review · Revisión gratuita](https://iadev-shield.netlify.app/) — analiza el ZIP en tu navegador y prepara el informe.
-- [Client dashboard · Panel gratuito](https://iadev-shield.netlify.app/dashboard) — guarda resúmenes de GitHub Actions.
-- [Private consulting · Consultoría con presupuesto previo](https://iadev-shield.netlify.app/#oscar) — revisa con Óscar los hallazgos de una entrega y acuerda cómo validarlos.
+**¿Quieres aprender a proteger tus aplicaciones?** En el [Máster de Ciberseguridad e Inteligencia Artificial](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield) puedes profundizar en el trabajo de seguridad que continúa después de esta lista.
+
+**¿Tienes una entrega próxima?** [Pide una revisión privada con Óscar](https://shield.iadevinvestiments.com/#oscar). Acordamos alcance y presupuesto antes de empezar. No publiques código privado ni credenciales en las incidencias de GitHub.
+
+- [Free web review · Revisión gratuita](https://shield.iadevinvestiments.com/) — analiza el ZIP en tu navegador y prepara el informe.
+- [Client dashboard · Panel gratuito](https://shield.iadevinvestiments.com/dashboard) — guarda resúmenes de GitHub Actions.
+- [Private consulting · Consultoría con presupuesto previo](https://shield.iadevinvestiments.com/#oscar) — revisa con Óscar los hallazgos de una entrega y acuerda cómo validarlos.
 
 **Usage / Uso.** You may download, run and use this version of the CLI and Action free of charge in personal and commercial projects. Puedes descargar y utilizar gratuitamente esta versión del CLI y la Action en proyectos personales y comerciales. IA DEV Investments · Óscar Domínguez.
