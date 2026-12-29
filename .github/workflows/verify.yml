@@ -16,12 +16,17 @@ jobs:
           echo '{"packageManager":"npm@10.2.0","engines":{"node":">=22"},"scripts":{"test":"node shield.mjs --self-test"}}' > package.json
           echo '{}' > package-lock.json
           touch README.md
+          printf '.env\n.env.*\n!.env.example\n' > .gitignore
       - uses: ./
         id: shield
         with:
           language: es
           mode: strict
-      - name: Confirm 9 checks
+      - name: Confirm all release checks
         env:
           PASSED: ${{ steps.shield.outputs.passed }}
-        run: test "$PASSED" = 9
+        run: |
+          case "$(node shield.mjs --version)" in
+            1.0.1) test "$PASSED" = 9 ;;
+            *) test "$PASSED" = 12 ;;
+          esac
