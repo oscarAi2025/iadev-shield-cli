@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// IA DEV Shield 1.0.0 | Free to run locally and in CI. See README.md.
+// IA DEV Shield 1.0.1 | Free to run locally and in CI. See README.md.
 import { readFileSync, readdirSync, lstatSync, mkdtempSync, writeFileSync, rmSync, appendFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import assert from 'node:assert/strict';
 
-const version = '1.0.0';
+const version = '1.0.1';
 const states = ['pass','review','fail'];
 const checks = [
  ['environment','Local environment files','Archivos de entorno','Exclude local .env files from the release.','Excluye los archivos .env locales de la entrega.'],
@@ -30,7 +30,16 @@ function inspect(dir, es) {
  const hasEnv = names.some(n=>/^\.env(?:\.|$)/i.test(n) && !/^\.env\.(example|sample|template)$/i.test(n));
  const locks = Object.entries({'package-lock.json':'npm','npm-shrinkwrap.json':'npm','pnpm-lock.yaml':'pnpm','yarn.lock':'yarn','bun.lock':'bun','bun.lockb':'bun'}).filter(([f])=>files.includes(f)).map(([,m])=>m);
  const manager = typeof pkg.packageManager==='string' && /^(npm|pnpm|yarn|bun)@\d+\.\d+\.\d+(?:[-+][\w.+-]+)?$/.exec(pkg.packageManager)?.[1];
- const runtime = [pkg.engines?.node,pkg.volta?.node].some(v=>typeof v==='string' && /\d/.test(v) && /^[v0-9.*xX |<>=~^+-]+$/.test(v));
+ // Recognize common Node ranges. Leave unfamiliar syntax for human review.
+ const runtime = [pkg.engines?.node,pkg.volta?.node].some(v=>{
+  if(typeof v!=='string'||v.length>256||!/[0-9]/.test(v))return false;
+  const version=/^v?\d+(?:\.(?:\d+|[xX*])){0,2}$/;
+  return v.split('||').every(range=>{
+   const halves=range.trim().split(/\s+-\s+/);
+   if(halves.length>1)return halves.length===2&&halves.every(h=>version.test(h));
+   return range.trim().replace(/(>=?|<=?|=|~|\^)\s+(?=v?\d)/g,'$1').split(/\s+/).every(t=>version.test(t.replace(/^(?:>=?|<=?|=|~|\^)/,'')));
+  });
+ });
  const test = pkg.scripts?.test;
  let ci=false;
  if(entries.some(e=>e.name==='.github' && e.isDirectory())){
@@ -65,11 +74,15 @@ function selfTest(){
 }
 function main(args){
  if(args.includes('--help')||args.includes('-h')){
-  console.log('node shield.mjs [folder] [--es] [--json] [--strict] [--report-only]\nnode shield.mjs --self-test\nhttps://iadev-shield.netlify.app/');return;
+  console.log('node shield.mjs [folder] [--es] [--json] [--strict | --report-only]\nnode shield.mjs --self-test\nhttps://iadev-shield.netlify.app/');return;
  }
  if(args.includes('--version'))return console.log(version);
  if(args.includes('--self-test'))return selfTest();
  const es=args.includes('--es'),dirs=args.filter(x=>!x.startsWith('-'));
+ if(args.includes('--strict')&&args.includes('--report-only')){
+  console.error(es?'Elige solo una opción, --strict o --report-only.':'Choose either --strict or --report-only.');
+  process.exitCode=2;return;
+ }
  if(dirs.length>1||args.some(a=>a.startsWith('-')&&!['--es','--json','--strict','--report-only','--ci'].includes(a)))throw Error();
  const r=inspect(resolve(dirs[0]||'.'),es),{pass,review,fail}=r.counts;
  const title='IA DEV Shield '+version+' | '+pass+' PASS · '+review+' REVIEW · '+fail+' FAIL';
