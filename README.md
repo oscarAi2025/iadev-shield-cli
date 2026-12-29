@@ -57,7 +57,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: oscarAi2025/iadev-shield-cli@ece542e2894b3216f4e664e93d276b43d600e2cb
+      - uses: oscarAi2025/iadev-shield-cli@7931a094040774617faa7d9234a7f66a0478a4a7
         id: shield
         with:
           language: es
