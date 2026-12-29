@@ -8,17 +8,21 @@
   <a href="#2--github-action"><img alt="Activar GitHub Action" src="https://img.shields.io/badge/ACTIVAR-GitHub_Action-10294D?style=for-the-badge&logo=github"></a>
 </p>
 
-# Ciberseguridad para apps creadas con IA y APIs Node.js
+# IA DEV Shield · Ciberseguridad para apps creadas con IA y APIs Node.js
 
-Tu app ya funciona. Vas a enviar el ZIP al cliente. **¿Has comprobado si también le estás enviando tu archivo `.env`?**
+**¿Le entregarías a tu cliente el archivo `.env` con tus claves?** Antes de enviar el ZIP, comprueba qué va dentro. Shield señala el problema y te dice qué corregir.
 
-IA DEV Shield revisa la entrega y te indica qué corregir. Úsalo con proyectos creados con Cursor, Copilot, Claude Code o cualquier otra herramienta que genere un proyecto Node.js. **Gratis para uso personal y comercial.** El CLI funciona sin cuenta, claves de API ni dependencias externas.
+**Free Node.js security checklist for AI-built apps and APIs.** Catch accidental `.env` files, embedded npm credentials and risky dependency sources before a release. Run 12 checks locally or in GitHub Actions. No sign-up, telemetry or external dependencies.
 
-[![Verify Shield](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml/badge.svg)](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml) · [English quick start](#1--quick-start--empieza-en-un-minuto) · [Los 12 controles del CLI](#3--twelve-checks--doce-controles)
+[**Probar la demo / Try the demo**](https://shield.iadevinvestiments.com/?utm_source=github&utm_medium=readme&utm_campaign=shield#results) · [**Descargar ZIP / Download CLI**](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip) · [**GitHub Marketplace**](https://github.com/marketplace/actions/ia-dev-shield)
 
-**Free application security checklist for AI-built Node.js apps and APIs.** Check your release folder locally or run the GitHub Action on pull requests. Get twelve results with next steps. [Download the CLI](https://github.com/oscarAi2025/iadev-shield-cli/archive/refs/heads/main.zip) · [See a real workflow run](https://github.com/oscarAi2025/iadev-shield-cli/actions/runs/52593274720)
+**La prueba de los dos ZIP.** Abre la demo y pulsa **ZIP inicial**. Verás dos fallos, cuatro puntos pendientes y tres superados. Pulsa **ZIP corregido** para ver los nueve controles web superados. Prueba después tu propio proyecto en local, sin enviarnos el código.
 
-**¿Has encontrado algo que corregir?** [Aprende a proteger tus apps con el máster de IA DEV Academy](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield) · [Revisa tu proyecto con Óscar](https://shield.iadevinvestiments.com/#oscar)
+¿Te ha servido? [**Deja una ⭐ en GitHub**](https://github.com/oscarAi2025/iadev-shield-cli) con el botón **Star**. La descarga es gratuita para uso personal y comercial, también sin estrella.
+
+[![Verify Shield](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml/badge.svg)](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml) · [English quick start](#1--quick-start--empieza-en-un-minuto) · [Los 12 controles del CLI](#3--twelve-checks--doce-controles) · [Ver ejecuciones reales](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml)
+
+**¿Quieres aprender a corregir estos problemas?** [Ver el máster de IA DEV Academy](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield) · [Pedir una revisión privada a Óscar](https://shield.iadevinvestiments.com/?utm_source=github&utm_medium=readme&utm_campaign=consultoria#oscar)
 
 ## ¿Qué quieres revisar hoy?
 
@@ -29,16 +33,15 @@ IA DEV Shield revisa la entrega y te indica qué corregir. Úsalo con proyectos 
 | Un **repositorio en GitHub** | Resumen en cada push y pull request | [**Copiar el workflow →**](#2--github-action) |
 | Varios **proyectos públicos** | Historial de resúmenes de GitHub Actions con cuenta gratuita | [**Abrir mi panel →**](https://shield.iadevinvestiments.com/dashboard) |
 
-## Prueba la diferencia antes de instalar nada
+## Así se lee un resultado del CLI
 
-En la [**demo de la app de reservas**](https://shield.iadevinvestiments.com/#results), pulsa **ZIP inicial** y después **ZIP corregido**. Los dos archivos pasan por los mismos controles del navegador.
+Ejemplo de un proyecto de Node.js con un archivo de entorno en la raíz, creado con Cursor, Claude Code, Copilot o cualquier otro editor.
 
-| Entrega de ejemplo | Fallidos | Pendientes | Superados |
-| --- | ---: | ---: | ---: |
-| ZIP inicial | 2 | 4 | 3 |
-| ZIP corregido | 0 | 0 | **9** |
+```text
+- FAIL | Archivos de entorno — Excluye los archivos .env locales de la entrega.
+```
 
-Si aparece `.env`, retíralo del paquete y revisa en privado si compartiste alguna clave. Si falta el comando de pruebas, configúralo y ejecuta las pruebas reales antes de entregar.
+Retira el archivo del paquete y vuelve a comprobarlo. Si compartiste una clave, revócala y sustitúyela. No pegues credenciales ni código privado en las incidencias de GitHub.
 
 > [!IMPORTANT]
 > El navegador aplica 9 controles al ZIP. El CLI y la Action añaden 3 comprobaciones locales sobre dependencias, credenciales del registro y exclusiones de Git. No hacen peticiones a tu API ni buscan CVE. Un informe favorable no certifica la seguridad de la aplicación.
@@ -89,7 +92,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: oscarAi2025/iadev-shield-cli@69b797effb2f18000ad7e5a18cd92f05b5ee071f
+      - uses: oscarAi2025/iadev-shield-cli@e8fe6467a046b8c0713b87470cb8f72f8f266bb1
         id: shield
         with:
           language: es
