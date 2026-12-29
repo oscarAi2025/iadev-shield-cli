@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="410" viewBox="0 0 1280 410" role="img" aria-labelledby="title desc">
+<title id="title">IA DEV Shield · Ciberseguridad para apps creadas con IA</title>
+<desc id="desc">Ejemplo de entrega Node.js con un .env incluido, un comando de pruebas pendiente y un bloqueo de versiones correcto.</desc>
+<defs><linearGradient id="night" x2="1" y2=".25"><stop stop-color="#051633"/><stop offset="1" stop-color="#133d82"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" stroke="#4387d8" fill="none" opacity=".22"/></pattern></defs>
+<rect width="1280" height="410" rx="24" fill="url(#night)"/><rect x="621" width="659" height="410" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+<path d="M60 48h43v23q-1 16-21.5 25Q61 87 60 71Z" fill="#287aff"/><path d="m75 62-7 7 7 7m13-14 7 7-7 7m-4-18-5 22" stroke="white" fill="none" stroke-width="3"/>
+<text x="119" y="81" font-weight="700" font-size="29" letter-spacing="2">IA DEV <tspan fill="#7cf2d3">SHIELD</tspan></text>
+<g font-weight="700" font-size="59" letter-spacing="-2"><text x="56" y="177">¿Creaste tu app con IA?</text><text x="56" y="249" fill="#7cf2d3">Revisa qué entregas.</text></g>
+<text x="60" y="313" font-size="27" fill="#d7e8ff">9 controles para proyectos Node.js</text>
+<text x="60" y="361" font-size="20" font-weight="700" letter-spacing="2" fill="#93b9f4">GRATIS   ·   CLI   /   GITHUB ACTION   /   WEB</text>
+<g transform="translate(761 50)"><rect width="467" height="310" rx="18" fill="#071933" stroke="#4872ae" stroke-width="2"/>
+<g transform="translate(25 32)" fill="#6694cd"><circle r="5"/><circle cx="18" r="5"/><circle cx="36" r="5"/></g>
+<text x="438" y="39" text-anchor="end" font-size="17" letter-spacing="2" fill="#a4c4ef">EJEMPLO  /  API</text>
+<path d="M0 64H467M26 150H441M26 223H441" stroke="#254063"/>
+<g font-family="monospace" font-size="21"><text x="26" y="119">.env</text><text x="26" y="192">scripts.test</text><text x="26" y="265">package-lock.json</text>
+<g text-anchor="end" font-weight="bold"><text x="438" y="119" fill="#ff938a">FAIL</text><text x="438" y="192" fill="#ffd47f">REVIEW</text><text x="438" y="265" fill="#7cf2d3">PASS</text></g></g></g></g></svg>
