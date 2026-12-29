@@ -25,8 +25,4 @@ jobs:
       - name: Confirm all release checks
         env:
           PASSED: ${{ steps.shield.outputs.passed }}
-        run: |
-          case "$(node shield.mjs --version)" in
-            1.0.1) test "$PASSED" = 9 ;;
-            *) test "$PASSED" = 12 ;;
-          esac
+        run: test "$PASSED" = 12
