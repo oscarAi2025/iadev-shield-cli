@@ -1,0 +1,27 @@
+name: Verify Shield
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: |
+          node shield.mjs --self-test
+          echo '{"packageManager":"npm@10.2.0","engines":{"node":">=22"},"scripts":{"test":"node shield.mjs --self-test"}}' > package.json
+          echo '{}' > package-lock.json
+          touch README.md
+      - uses: ./
+        id: shield
+        with:
+          language: es
+          mode: strict
+      - name: Confirm 9 checks
+        env:
+          PASSED: ${{ steps.shield.outputs.passed }}
+        run: test "$PASSED" = 9
