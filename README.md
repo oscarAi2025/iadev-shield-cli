@@ -22,7 +22,7 @@
 
 [![Verify Shield](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml/badge.svg)](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml) · [English quick start](#1--quick-start--empieza-en-un-minuto) · [Los 12 controles del CLI](#3--twelve-checks--doce-controles) · [Ver ejecuciones reales](https://github.com/oscarAi2025/iadev-shield-cli/actions/workflows/verify.yml)
 
-**¿Quieres aprender a corregir estos problemas?** [Ver el máster de IA DEV Academy](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield) · [Pedir una revisión privada a Óscar](https://shield.iadevinvestiments.com/?utm_source=github&utm_medium=readme&utm_campaign=consultoria#oscar)
+[**Ver cursos de ciberseguridad en IA desde 29 USD ↗**](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield_academy&utm_content=cli_top#rutas) · [**Pedir presupuesto a Óscar para mi app ↗**](https://shield.iadevinvestiments.com/?utm_source=github&utm_medium=readme&utm_campaign=shield_consultoria&utm_content=cli_top#oscar)
 
 ## ¿Qué quieres revisar hoy?
 
@@ -130,14 +130,23 @@ Exit codes / Códigos de salida — 0 accepted · 1 blocked by selected policy �
 
 **Alcance.** Un resultado favorable solo cubre la lista anterior. El CLI revisa también .npmrc y .gitignore en la raíz. No se ejecutan scripts ni se leen valores de archivos .env. Comprueba los resultados, las pruebas reales y la configuración antes de entregar.
 
-## 4 · De la revisión a la entrega
+## 4 · ¿Qué haces después del informe?
 
-**¿Quieres aprender a proteger tus aplicaciones?** En el [Máster de Ciberseguridad e Inteligencia Artificial](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield) puedes profundizar en el trabajo de seguridad que continúa después de esta lista.
+**Shield sigue siendo gratis.** Si quieres aprender con casos prácticos o revisar una entrega con ayuda, elige la opción que encaje contigo.
 
-**¿Tienes una entrega próxima?** [Pide una revisión privada con Óscar](https://shield.iadevinvestiments.com/#oscar). Acordamos alcance y presupuesto antes de empezar. No publiques código privado ni credenciales en las incidencias de GitHub.
+| Objetivo | Qué vas a trabajar | Siguiente paso |
+| --- | --- | --- |
+| Aprender a protegerte | Reconoce suplantaciones y prepara un protocolo familiar. | [Curso Personal · 29 USD](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield_academy&utm_content=cli_personal#rutas) |
+| Formar a tu equipo | Decide qué datos compartir con la IA y quién autoriza cada operación. | [Curso Empresa · 99 USD por persona](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield_academy&utm_content=cli_empresa#rutas) |
+| Aprender a auditar sistemas de IA | Completa 21 prácticas y documenta un proyecto de auditoría. | [Ver el máster · 150 USD](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield_academy&utm_content=cli_master#rutas) |
+
+Formación online en español · Pago único · IA DEV Academy
+
+**¿Vas a entregar una app a un cliente?** En una sesión privada con Óscar Domínguez, revisa qué corregir primero y cómo validar cada cambio. Indica el tipo de proyecto y tu fecha de entrega. Evita compartir código privado o credenciales.
+
+[**Pedir presupuesto por WhatsApp o correo →**](https://shield.iadevinvestiments.com/?utm_source=github&utm_medium=readme&utm_campaign=shield_consultoria&utm_content=cli_review#oscar) · [Seguir con Shield gratis](https://shield.iadevinvestiments.com/#descargas)
 
 - [Free web review · Revisión gratuita](https://shield.iadevinvestiments.com/) — analiza el ZIP en tu navegador y prepara el informe.
 - [Client dashboard · Panel gratuito](https://shield.iadevinvestiments.com/dashboard) — guarda resúmenes de GitHub Actions.
-- [Private consulting · Consultoría con presupuesto previo](https://shield.iadevinvestiments.com/#oscar) — revisa con Óscar los hallazgos de una entrega y acuerda cómo validarlos.
 
 **Usage / Uso.** You may download, run and use this version of the CLI and Action free of charge in personal and commercial projects. Puedes descargar y utilizar gratuitamente esta versión del CLI y la Action en proyectos personales y comerciales. IA DEV Investments · Óscar Domínguez.
